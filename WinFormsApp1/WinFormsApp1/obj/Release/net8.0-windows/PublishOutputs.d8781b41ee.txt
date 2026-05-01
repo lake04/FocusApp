@@ -1,0 +1,5 @@
+C:\Users\wjdgh\FocusApp\WinFormsApp1\WinFormsApp1\bin\Release\net8.0-windows\publish\WinFormsApp1.exe
+C:\Users\wjdgh\FocusApp\WinFormsApp1\WinFormsApp1\bin\Release\net8.0-windows\publish\WinFormsApp1.dll
+C:\Users\wjdgh\FocusApp\WinFormsApp1\WinFormsApp1\bin\Release\net8.0-windows\publish\WinFormsApp1.deps.json
+C:\Users\wjdgh\FocusApp\WinFormsApp1\WinFormsApp1\bin\Release\net8.0-windows\publish\WinFormsApp1.runtimeconfig.json
+C:\Users\wjdgh\FocusApp\WinFormsApp1\WinFormsApp1\bin\Release\net8.0-windows\publish\WinFormsApp1.pdb
